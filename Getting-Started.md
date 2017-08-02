@@ -28,7 +28,7 @@ CA Service Virtualization as Code is available for installation from GitHub. You
 
 2. Click Release.
 
-![getting started1](https://github.com/CA-DevTest/SV-as-Code/blob/master/gettingstarted_image%201.jpg)
+![getting started1](https://github.com/CA-DevTest/SV-as-Code/blob/master/documentation/images/gettingstarted_image%201.jpg)
 
 
 
