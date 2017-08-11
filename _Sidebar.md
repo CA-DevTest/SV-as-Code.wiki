@@ -11,6 +11,8 @@
 
 [[HTTP GET & POST]]
 
+[[JSON]]
+
 # Code Examples
 
 # Acknowledgments
