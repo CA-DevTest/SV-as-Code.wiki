@@ -7,7 +7,7 @@
 
 # Code Library
 
-[[Code Library Instructions]]
+[[How to use the Code Library]]
 
 [[HTTP GET & POST]]
 
