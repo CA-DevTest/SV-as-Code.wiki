@@ -1,5 +1,5 @@
 
-This page contains examples of common use cases for SV as Code. These examples provide a virtualized service on <http://www.ca.com/portfolio>, which currently does not exist. Each use case includes information specific to that use case and sample code.
+This section contains examples of common use cases for SV as Code. These examples provide a virtualized service on <http://www.ca.com/portfolio>, which currently does not exist. Each use case includes information specific to that use case and sample code.
 
 ************************************************************************************************************************
 
