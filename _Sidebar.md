@@ -13,7 +13,7 @@
 
 [[JSON]]
 
-[[MATCHING]]
+[[Matching]]
 
 [[URL Parameters]]
 
