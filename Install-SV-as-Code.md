@@ -1,5 +1,3 @@
-## Install SV as Code
-
 CA Service Virtualization as Code is available for installation from GitHub. You can clone the project or download the code directly from the SV as Code GitHub page.
 
 1. Access the following URL: <https://github.com/CA-DevTest/SV-as-Code>.
