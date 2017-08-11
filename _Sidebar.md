@@ -19,9 +19,6 @@
 
 [[Complex Assertions]]
 
-
-# Code Examples
-
 # Acknowledgments
 
 [[Third Party Acknowledgments]]
