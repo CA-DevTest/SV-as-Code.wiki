@@ -11,8 +11,7 @@
 
 [[Code Library]]
 
-
-# Examples
+#Code Examples
 
 # Acknowledgments
 
