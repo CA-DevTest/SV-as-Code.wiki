@@ -1,8 +1,6 @@
 # Getting Started
 [[Home]]
 
-[[Overview]]
-
 [[Features]]
 
 [[Install SV as Code]]
