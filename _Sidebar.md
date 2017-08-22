@@ -3,7 +3,7 @@
 
 [[Features]]
 
-[[Install SV as Code]]
+[[Quick Start Guide]]
 
 # Code Library
 
