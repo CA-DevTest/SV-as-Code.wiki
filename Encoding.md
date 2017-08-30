@@ -1,5 +1,5 @@
 ### Encoded Request and Response (Compressed Payloads)
-SVasCode also supports encoded requests and can work with them effortlessly as shown in the example below. The only requirement for working with compressed payloads is to define the header `Content-Enconding` with an algorithm. At the moment supported algorithms are `deflate` and `gzip`. This means that even when a compressed payload is sent in the request, it is still possible to use body matchers e.g. JSONPath as shown on the example.
+SV as Code also supports encoded requests and can work with them effortlessly as shown in the example below. The only requirement for working with compressed payloads is to define the header `Content-Enconding` with an algorithm. At the moment supported algorithms are `deflate` and `gzip`. This means that even when a compressed payload is sent in the request, it is still possible to use body matchers e.g. JSONPath as shown on the example.
 
 The same is also applied to responses. Define the `Content-Enconding` header to return the response with a compressed body.
 
