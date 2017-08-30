@@ -6,6 +6,4 @@ SV as Code is a free tool that lets you create HTTP virtual service definitions 
 
 "Do more with less, and do it faster" sums up today's DevOps environment. SV as Code helps developers do just that.
 
-
-
-
+See the **[[Quick Start Guide]]** to install and setup SV as code.

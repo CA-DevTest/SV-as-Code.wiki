@@ -3,15 +3,35 @@ This section contains examples of common use cases for SV as Code. These example
 
 ************************************************************************************************************************
 
-[HTTP GET & POST](https://github.com/CA-DevTest/SV-as-Code/wiki/HTTP-GET-%26-POST)
+### Core Functionality
 
-[JSON](https://github.com/CA-DevTest/SV-as-Code/wiki/JSON)
+[[HTTP GET and POST]]
 
-[Matching](https://github.com/CA-DevTest/SV-as-Code/wiki/Matching)
+[[Lambda]]
 
-[URL Parameters](https://github.com/CA-DevTest/SV-as-Code/wiki/URL-Parameters)
+[[Matching]]
 
-[Complex Assertions](https://github.com/CA-DevTest/SV-as-Code/wiki/Complex-Assertions)
+[[Different File Formats]]
 
+[[Complex Assertions]]
+
+[[Exporting Created Services]]
+
+[[HTTPs]]
+
+### Advanced Functionality
+
+[[URL Parameters]]
+
+[[Basic Authorization]]
+
+[[Encoding]]
+
+[[Magic Dates]]
+
+[[Magic Strings]]
+
+[[Post Call Verification]]
 
 ************************************************************************************************************************
+

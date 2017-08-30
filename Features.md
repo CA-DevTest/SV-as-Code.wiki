@@ -7,3 +7,5 @@ SV as Code includes the following key features:
 * SV as Code also allows developers to import and export Request/Response (RR) pairs to reuse and share virtual assets across teams. This saves time by eliminating the need to create new assets from scratch.
 
 * SV as Code supports virtualizing both REST and SOAP services to fully cover your web service virtualization.
+
+* SV as Code supports lambda expression from Java 8.

@@ -1,15 +1,13 @@
-
-
 ### Verification of Invocation Count
 
-This service is configured to respond to GET requests that are defined using the forGet(String url) method, and test check how many times the virtualized service is invoked.
+This service is configured to respond to GET requests that are defined using the `forGet(String url)` method, and test check how many times the virtualized service is invoked.
 
 For more complex asserting, you can also use advanced matchers such as the following:
 
 * moreThan()
-* moreThanOrEquals
-* lessThan
-* lessThanOrEquals()
+* moreThanOrEqualsTo()
+* lessThan()
+* lessThanOrEqualsTo()
 <br>
 
 **Verification of invocation**
@@ -17,9 +15,9 @@ For more complex asserting, you can also use advanced matchers such as the follo
 ```java
 
 public class VerificationExample {
- 
+
   private static final String URL = "http://www.ca.com/portfolio";
- 
+
   private static final String JSON_EXAMPLES_PORTFOLIO = "{"
       + "\"portfolio\": {\n"
       + "   \"id\": \"1\",\n"
@@ -33,11 +31,10 @@ public class VerificationExample {
       + "    \"CA Service Virtualization\"\n"
       + "  ]\n"
       + "}}";
- 
+
   @Rule
   public VirtualServerRule vs = new VirtualServerRule();
- 
- 
+
   @Test
   public void testInvokedCount() throws Exception {
     forGet(URL)
@@ -46,13 +43,16 @@ public class VerificationExample {
             okMessage()
                 .withJsonBody(JSON_EXAMPLES_PORTFOLIO)
         ).invoked(2);
- 
+
     HttpClient client = HttpClientBuilder.create().build();
     HttpGet request = new HttpGet(URL);
- 
+    request.addHeader("Accept-Language", "en_us");
+
     client.execute(request);
     client.execute(request);
   }
 }
 
 ```
+**For a complete example see:**
+[VerificationExample](https://github.com/CA-DevTest/SV-as-Code/blob/master/svcode-examples/src/test/java/com/ca/svcode/example/VerificationExample.java)

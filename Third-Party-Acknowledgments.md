@@ -1,4 +1,4 @@
-The [attached zip file](https://github.com/CA-DevTest/SV-as-Code/raw/master/documentation/files/ThirdPartyAcknowledgments%20(1).zip) contains all third party acknowledgment information for the following products:
+The [attached zip file](https://github.com/CA-DevTest/SV-as-Code/blob/master/wiki/files/ThirdPartyAcknowledgments.zip) contains all third party acknowledgment information for the following products:
 
 * accessors-smart 1.1
 * ASM 5.0.3
