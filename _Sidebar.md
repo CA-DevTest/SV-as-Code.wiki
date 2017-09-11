@@ -49,3 +49,5 @@
 
 [[Third Party Acknowledgments]]
 
+[[Documentation Legal Notice]]
+
